@@ -40,4 +40,4 @@ with ui.column().classes('items-center justify-center w-full h-screen gap-8'):
         task_view()
 
 
-ui.run(title='SimpleCalculator',host='0.0.0.0',port=8080)
+ui.run(title='SimpleToDo',host='0.0.0.0',port=8080)
